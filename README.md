@@ -1,3 +1,7 @@
+[![nofork.png](https://i.postimg.cc/fyZP2WPF/nofork.png)](https://postimg.cc/8JKwsGNB)
+*This is not a fork, except in the most trivial sense. It is a placeholder for a RenkuOS build of this application.
+If you want to contribute to the development of the application, please send your PRs upstream.*
+
 # Eliza chatbot in Python
 
 Loosely based on Charles Hayden's version in Java, at http://chayden.net/eliza/Eliza.html. 
